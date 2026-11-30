@@ -1,0 +1,452 @@
+
+:root {
+    --color-rojo: #cc0000;
+    --color-oscuro: #121212;
+    --color-tarjeta: #1c1c1c;
+    --color-texto: #ffffff;
+    --color-texto-secundario: #b0b0b0;
+}
+
+#pagina-menu,
+#pagina-menu * {
+    box-sizing: border-box;
+}
+
+#pagina-menu {
+    font-family: 'Open Sans', sans-serif;
+    background-color: #f5f5f5;
+    color: #000;
+    overflow-x: hidden;
+    width: 100%;
+}
+
+#pagina-menu h1,
+#pagina-menu h2,
+#pagina-menu h3,
+#pagina-menu h4 {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+}
+
+.encabezado {
+    width: 100%;
+}
+
+.franja-superior {
+    background-color: #c90000;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    font-family: Arial, sans-serif;
+    font-size: 18px;
+}
+
+.barra-navegacion {
+    background-color: black;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 4%;
+    border-bottom: 1.5px solid white ;
+}
+
+.logo {
+    font-family: Georgia, serif;
+    font-size: 28px;
+    font-weight: bold;
+    text-align: center;
+    line-height: 1.1;
+}
+
+.menu {
+    display: flex;
+    list-style: none;
+    gap: 40px;
+    margin: 0;
+    padding: 0;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+    font-family: Arial, sans-serif;
+    font-size: 20px;
+    padding-bottom: 10px;
+    transition: 0.3s;
+}
+
+.menu a:hover,
+.menu a.activo {
+    color: red;
+    border-bottom: 3px solid red;
+}
+
+
+#pagina-menu .hero-menu {
+    position: relative;
+    background-image: url("imagen-\ pizza.jpg");
+    background-size: cover;
+    background-position: center;
+    height: 350px;
+    display: flex;
+    align-items: center;
+    padding-left: 50px;
+}
+
+#pagina-menu .hero-menu::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    
+}
+
+#pagina-menu .hero-text {
+    position: relative;
+    z-index: 10;
+    color: white;
+}
+
+#pagina-menu .hero-text h1 {
+    font-size: 60px;
+    line-height: 1;
+    font-weight: 100;
+    text-transform: uppercase;
+}
+
+#pagina-menu .hero-text .text-red {
+    color: var(--color-rojo);
+    font-size: 70px;
+    display: block;
+    margin-bottom: 0px;
+     line-height: 1.5;
+    
+}
+
+#pagina-menu .hero-text p {
+    font-size: 20px;
+    line-height: 1;
+    max-width: 500px;
+}
+
+#pagina-menu .hero-text hr {
+    width: 50px;
+    margin-top: 15px;
+}
+
+
+/* ================================= */
+/* CUADRÍCULA DEL MENÚ */
+/* ================================= */
+
+#pagina-menu .menu-grid-container {
+    padding: 60px 50px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+#pagina-menu .menu-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    grid-gap: 30px;
+    justify-items: center;
+}
+
+#pagina-menu .pizza-card {
+    background-color: var(--color-tarjeta);
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+}
+
+#pagina-menu .pizza-card:hover {
+    transform: translateY(-5px);
+}
+
+#pagina-menu .pizza-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+#pagina-menu .pizza-info {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    color: white;
+}
+
+#pagina-menu .pizza-info h3 {
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+#pagina-menu .pizza-info p {
+    font-size: 14px;
+    color: var(--color-texto-secundario);
+    margin-bottom: 20px;
+    flex: 1;
+}
+
+#pagina-menu .precio-comprar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#pagina-menu .precio-comprar span {
+    color: var(--color-rojo);
+    font-size: 22px;
+    font-weight: 700;
+    font-family: 'Montserrat', sans-serif;
+}
+
+#pagina-menu .btn-comprar {
+    background-color: var(--color-rojo);
+    color: white;
+    border: none;
+    padding: 8px 20px;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+    text-transform: uppercase;
+    font-size: 13px;
+    transition: background-color 0.3s;
+}
+
+#pagina-menu .btn-comprar:hover {
+    background-color: #990000;
+}
+
+
+/* ================================= */
+/* PIE DE PÁGINA */
+/* ================================= */
+
+/* ================================= */
+/* PIE DE PÁGINA */
+/* ================================= */
+
+.pie-pagina,
+.pie-pagina * {
+    box-sizing: border-box;
+}
+
+.pie-pagina {
+    background-color: #110e0e;
+    color: #ffffff;
+    padding: 35px 5%;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+.contenido-footer {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    align-items: stretch;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.columna-footer {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 15px 25px;
+}
+
+.columna-footer:not(:last-child) {
+    border-right: 1px solid rgba(255, 255, 255, 0.45);
+}
+
+.footer-logo h2 {
+    font-family: Georgia, serif;
+    font-weight: bold;
+    font-size: 32px;
+    line-height: 1.15;
+    margin: 0 0 12px;
+    color: #ffffff;
+}
+
+.footer-logo p {
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    font-weight: normal;
+    color: #d9d9d9;
+    margin: 0;
+}
+
+.contacto-footer h3,
+.redes-footer h3 {
+    font-family: Georgia, serif;
+    font-weight: normal;
+    font-size: 24px;
+    margin: 0 0 14px;
+    color: #ffffff;
+}
+
+.contacto-footer p {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    font-size: 14px;
+    line-height: 1.4;
+    margin: 6px 0;
+    color: #e6e6e6;
+}
+
+.contacto-footer svg {
+    flex-shrink: 0;
+    color: #c90000;
+}
+
+.redes-botones {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+    max-width: 180px;
+}
+
+.btn-red {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    width: 100%;
+    padding: 9px 16px;
+    background-color: #1c1818;
+    color: #ffffff;
+    border: 1px solid rgba(255, 255, 255, 0.28);
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: bold;
+    text-decoration: none;
+    transition: background-color 0.25s ease, border-color 0.25s ease, transform 0.2s ease;
+}
+
+.btn-red:hover {
+    background-color: #c90000;
+    border-color: #c90000;
+    color: #ffffff;
+    transform: translateY(-2px);
+}
+
+
+/* ================================= */
+/* DISEÑO RESPONSIVE */
+/* ================================= */
+
+@media screen and (max-width: 992px) {
+
+    .menu {
+        gap: 20px;
+    }
+
+    .menu a {
+        font-size: 17px;
+    }
+
+    .columna-footer {
+        padding: 15px;
+    }
+
+}
+
+@media screen and (max-width: 768px) {
+
+    /* Footer */
+    .pie-pagina {
+        padding: 25px 5%;
+    }
+
+    .contenido-footer {
+        grid-template-columns: 1fr;
+    }
+
+    .columna-footer {
+        padding: 20px 10px;
+    }
+
+    .columna-footer:not(:last-child) {
+        border-right: none;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.45);
+    }
+
+    .redes-botones {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+        max-width: 100%;
+    }
+
+    .btn-red {
+        width: auto;
+        min-width: 130px;
+    }
+
+}
+
+@media screen and (max-width: 700px) {
+
+    /* Encabezado */
+    .barra-navegacion {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .menu {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+    }
+
+    .menu a {
+        font-size: 15px;
+    }
+
+    .franja-superior {
+        font-size: 13px;
+    }
+
+    /* Hero */
+    #pagina-menu .hero-menu {
+        padding-left: 20px;
+    }
+
+    /* Catálogo */
+    #pagina-menu .menu-grid-container {
+        padding: 40px 20px;
+    }
+
+    #pagina-menu .menu-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+@media screen and (max-width: 480px) {
+    .footer-logo h2 {
+        font-size: 26px;
+    }
+
+    .contacto-footer h3,
+    .redes-footer h3 {
+        font-size: 20px;
+    }
+
+    .footer-logo p,
+    .contacto-footer p,
+    .btn-red {
+        font-size: 13px;
+    }
+}
